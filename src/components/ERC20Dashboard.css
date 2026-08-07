@@ -1,0 +1,129 @@
+.erc20-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.hero-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.section-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.dashboard-card h1,
+.dashboard-card h2 {
+  margin: 0;
+}
+
+.token-address-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.token-address-row label {
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.token-address-row input,
+.form-stack input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.token-address-row button,
+.form-stack button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.stat-box,
+.result-line {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-box span,
+.result-line span {
+  font-size: 12px;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+.stat-box strong,
+.result-line strong {
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.wallet-status,
+.write-message,
+.info-banner,
+.error-banner {
+  font-size: 14px;
+}
+
+.error-banner {
+  color: #b91c1c;
+  background: #fef2f2;
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.info-banner {
+  color: #1d4ed8;
+  background: #eff6ff;
+  padding: 12px 14px;
+  border-radius: 12px;
+}
