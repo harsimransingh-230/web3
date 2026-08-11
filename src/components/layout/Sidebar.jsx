@@ -4,7 +4,6 @@ import {
   FaHome,
   FaExchangeAlt,
   FaSearch,
-  FaWallet,
   FaUsers,
   FaInfinity,
   FaColumns,
@@ -27,10 +26,6 @@ const Sidebar = ({ active, onSelect }) => {
     {
       title: "Transaction Explorer",
       icon: <FaSearch />,
-    },
-    {
-      title: "Wallet Connect",
-      icon: <FaWallet />,
     },
     {
       title: "Employee Management",

@@ -67,7 +67,7 @@
 .employee-stats div,
 .employee-toolbar,
 .employee-table-wrap,
-.pagination-bar {
+.infinite-scroll-status {
   background: #fff;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
@@ -114,8 +114,7 @@
 .employee-search input,
 .employee-toolbar select,
 .form-grid input,
-.form-grid select,
-.pagination-controls select {
+.form-grid select {
   background: #fff;
   border: 1px solid #d1d5db;
   border-radius: 8px;
@@ -209,7 +208,6 @@
 }
 
 .row-actions,
-.pagination-controls,
 .modal-actions {
   align-items: center;
   display: flex;
@@ -243,7 +241,7 @@
   text-align: center;
 }
 
-.pagination-bar {
+.infinite-scroll-status {
   align-items: center;
   display: flex;
   justify-content: space-between;
@@ -251,13 +249,14 @@
   padding: 12px 14px;
 }
 
-.pagination-bar span {
+.infinite-scroll-status span,
+.infinite-scroll-status strong {
   color: #6b7280;
   font-size: 14px;
 }
 
-.pagination-controls select {
-  min-width: 105px;
+.employee-scroll-sentinel {
+  height: 1px;
 }
 
 .modal-backdrop {
@@ -324,9 +323,10 @@
 
 @media (max-width: 900px) {
   .employee-heading,
-  .pagination-bar {
+  .infinite-scroll-status {
     align-items: stretch;
     flex-direction: column;
+    gap: 8px;
   }
 
   .employee-toolbar {

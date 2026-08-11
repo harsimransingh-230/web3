@@ -168,12 +168,6 @@ function App() {
     "ERC20 Dashboard": <ERC20Dashboard />,
     "Token Swap": <TokenSwap />,
     "Transaction Explorer": <TransactionExplorer />,
-    "Wallet Connect": (
-      <div>
-        <h1>Wallet Connect</h1>
-        <p>Coming soon.</p>
-      </div>
-    ),
     "Employee Management": <EmployeeManagement />,
     "Infinite Scroll": <InfiniteScrollTable />,
     "Kanban Board": <KanbanBoard />,
