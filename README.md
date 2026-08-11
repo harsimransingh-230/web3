@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # task
+=======
+# WEB3 TASK
+>>>>>>> d8caa6c28a9a93b284839e4a9525ac3e1141644f
 
 
 
@@ -16,14 +20,22 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
+<<<<<<< HEAD
 git remote add origin https://git.antiersolutions.com/harsimran.singh/task.git
+=======
+git remote add origin https://git.antiersolutions.com/harsimran.singh/web3-task.git
+>>>>>>> d8caa6c28a9a93b284839e4a9525ac3e1141644f
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
+<<<<<<< HEAD
 - [ ] [Set up project integrations](https://git.antiersolutions.com/harsimran.singh/task/-/settings/integrations)
+=======
+- [ ] [Set up project integrations](https://git.antiersolutions.com/harsimran.singh/web3-task/-/settings/integrations)
+>>>>>>> d8caa6c28a9a93b284839e4a9525ac3e1141644f
 
 ## Collaborate with your team
 
@@ -91,6 +103,7 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+<<<<<<< HEAD
 =======
 # React + Vite
 
@@ -109,3 +122,5 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
 >>>>>>> 633986d (initial commit)
+=======
+>>>>>>> d8caa6c28a9a93b284839e4a9525ac3e1141644f
